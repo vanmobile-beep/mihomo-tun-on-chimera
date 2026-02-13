@@ -1,0 +1,4 @@
+type = process
+command = /usr/bin/mihomo -d /etc/mihomo
+depends-on = network.target
+depends-on = local.target
